@@ -1,0 +1,110 @@
+body{
+  display: flex;
+  justify-content: center;
+
+}
+.navBar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  width: 1280px;
+}
+.navlogo{
+  height: 50px;
+}
+.navhref{
+  gap: 25px;
+  display: flex;  
+}
+.navbut{
+    padding: 18px 30px;
+    background-color: #FFFFFF66;
+    border: solid 1px white;
+    border-radius: 10px;
+    opacity: 40%;
+    transition: 0.3s ease;
+}
+.navbut:hover{
+    opacity: 1;
+    transition: 0.3s ease-in-out;
+}
+.navMain{
+    display: flex;
+    padding-top: 130px;
+}
+.navMainText{
+    font-size: 80px;
+    line-height: 88px;
+    padding-bottom: 60px;
+}
+.navMainGrid{
+    display: grid;
+    gap: 40px;
+}
+.navMainGrid button{
+    padding: 18px 35px;
+    background-color: #6259EA;
+    color: white;
+}
+.navkvadrat{
+    width: 15px;
+    height: 15px;
+    background-color: #EA5959;
+}
+.navred{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+header{
+    padding-top: 20px;
+    background-image: url('./bghead.png');
+    background-position: center;
+    height: 100vh;
+    background-position-x: 650px;
+    
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.mess{
+    display: grid;
+    align-items: flex-end;
+}
+.butandmes{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 1280px;
+}
+.secimage img{
+    width: 140px;
+    height: 50px;
+}
+.secimage{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    
+    height: 180px;
+    align-items: center;
+}
+.numbers{
+    background-image: url('./bg2.png');
+    background-position: center;
+    height: 100vh;
+    background-position-x: -10px;
+    background-position-y: -50px;
+    display: flex;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.since{
+    font-size: 17px;
+}
+.num{
+    font-size: 70px;
+}
+.numbersGrid{
+    display: grid;
+}
